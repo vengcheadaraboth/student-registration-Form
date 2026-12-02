@@ -1,0 +1,144 @@
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #0054A6;
+    font-size: 20px;
+}
+
+input[type="text"],
+input[type="email"],
+select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+    font-size: 15px;
+}
+ 
+input:focus,
+select:focus {
+    outline: 2px solid #FFD500;
+    border-color: #0054A6;
+}
+
+button[type="submit"] {
+    background-color: #0054A6;
+    color: white;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+button[type="submit"]:hover {
+    background-color: #FFD500;
+    color: #0054A6;
+}
+
+button[type="reset"] {
+    background-color: #FFD500;
+    color: #0054A6;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+button[type="reset"]:hover {
+    background-color: #cccccc;
+}
+
+.subject {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+.subject-option {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 0px;
+    color: #333;
+    font-weight: normal;
+    font-size: 16px;
+    cursor: pointer;
+    padding: 10px 15px;
+    border: 1px solid #0054A6;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+.subject-option input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    accent-color: #0054A6;
+    cursor: pointer;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #082B50;
+    margin: 0;
+    padding: 30px 15px;
+}
+
+header {
+    max-width: 500px;
+    margin: auto;
+    box-sizing: border-box;
+    background-color: #0054A6;
+    color: white;
+    padding: 25px 20px;
+    text-align: center;
+    border-top: 6px solid #FFD500;
+    border-radius: 15px 15px 0px 0px;
+}
+
+form {
+    max-width: 500px;
+    margin: auto;
+    box-sizing: border-box;
+    background-color: #F5F8FC;
+    padding: 20px;
+    border-radius: 0px 0px 15px 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+form { 
+    animation: glow 3s infinite alternate;
+}
+@keyframes glow {
+    0% {
+        box-shadow: 0 0 10px #0054A6;
+    }
+   to {
+        box-shadow: 0 0 25px #FFD500;
+    }
+}
+header h1 {
+    margin: 0;
+    font-size: 26px;
+}
+
+header p {
+    margin-bottom: 0;
+}
+
+footer {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 13px;
+    color: #FFD500;
+}
+
+
