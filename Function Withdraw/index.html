@@ -1,0 +1,41 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bank Withdrawal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <div class="bank-card">
+            <h1>My Bank</h1>
+            <p>Available Balance</p>
+
+            <h2 id="balance">$5,000.00</h2>
+
+            <div class="withdraw-section">
+                <h3>Withdraw Money</h3>
+
+                <input
+                    type="number"
+                    id="amount"
+                    placeholder="Enter amount ($)"
+                    min="0.01"
+                    step="0.01"
+                >
+
+                <button onclick="withdraw()">
+                    Withdraw
+                </button>
+
+                <p id="message"></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
